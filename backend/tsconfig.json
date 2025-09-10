@@ -1,0 +1,32 @@
+    {
+      "compilerOptions": {
+        "module": "commonjs",
+        "declaration": true,
+        "removeComments": true,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "useDefineForClassFields": false,
+        "target": "ES2021",
+        "moduleResolution": "node",
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "strict": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "plugins": [],
+        "jsx": "react-jsx",
+        "noImplicitAny": false,
+        "noImplicitThis": false,
+        "noUnusedLocals": false,
+        "noUnusedParameters": false,
+        "noImplicitReturns": false,
+        "noFallthroughCasesInSwitch": false,
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "declarationMap": false,
+        "sourceMap": true,
+        "downlevelIteration": true,
+        "lib": ["ES2021", "DOM"]
+      },
+      "exclude": ["node_modules", "dist"]
+    }
